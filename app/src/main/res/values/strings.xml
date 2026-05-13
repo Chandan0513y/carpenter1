@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Craftify</string>
+    <string name="category_sofa">SOFA</string>
+    <string name="category_bed">BED</string>
+    <string name="category_table">TABLE</string>
+    <string name="category_cabinet">CABINET</string>
+    <string name="portfolio">MY PORTFOLIO</string>
+    <string name="choose_category">Choose Category</string>
+</resources>

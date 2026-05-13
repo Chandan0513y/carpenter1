@@ -1,0 +1,149 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+            <ImageView
+                android:id="@+id/selectedImage"
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/sofa1" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/woodRequirementDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Standard Wood Needed: 40 sq.ft"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cost &amp; Material Estimator"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#3E2723"
+            android:paddingBottom="12dp" />
+
+        <!-- Dimensions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+            <EditText
+                android:id="@+id/length"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Length (ft)"
+                android:inputType="numberDecimal"
+                android:layout_marginEnd="5dp"
+                android:background="@android:drawable/editbox_background_normal"
+                android:padding="12dp"
+                android:importantForAutofill="no" />
+            <EditText
+                android:id="@+id/width"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Width (ft)"
+                android:inputType="numberDecimal"
+                android:layout_marginStart="5dp"
+                android:background="@android:drawable/editbox_background_normal"
+                android:padding="12dp"
+                android:importantForAutofill="no" />
+        </LinearLayout>
+
+        <!-- Pricing -->
+        <EditText
+            android:id="@+id/price"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Material Price per sq.ft"
+            android:inputType="numberDecimal"
+            android:background="@android:drawable/editbox_background_normal"
+            android:padding="12dp"
+            android:importantForAutofill="no" />
+
+        <EditText
+            android:id="@+id/laborCost"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Labor Cost (₹)"
+            android:inputType="numberDecimal"
+            android:background="@android:drawable/editbox_background_normal"
+            android:padding="12dp"
+            android:importantForAutofill="no" />
+
+        <Spinner
+            android:id="@+id/materialSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="15dp"
+            android:background="@android:drawable/btn_dropdown"/>
+
+        <Button
+            android:id="@+id/calcBtn"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="20dp"
+            android:text="CALCULATE ROUGH COST"
+            android:backgroundTint="#388E3C"
+            android:textSize="16sp" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#E8F5E9"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+            <TextView
+                android:id="@+id/result"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Total Cost will appear here"
+                android:textSize="18sp"
+                android:textColor="#1B5E20"
+                android:textStyle="bold" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recent Quotes"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/historyList"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+
+</ScrollView>
